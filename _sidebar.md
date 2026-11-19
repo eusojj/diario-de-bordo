@@ -8,6 +8,7 @@
   - [Primeiro envio](blog/2026-09-23-formacao-da-equipe.md)
   - [Segundo envio](blog/2026-10-07-segundo-envio.md)
   - [Terceiro envio](blog/2026-10-28-terceiro-envio.md)
+  - [Quarto envio](blog/2026-11-18-quarto-envio.md)
 
 <!--
 Toda vez que você criar uma entrada nova em blog/ (5x no semestre, uma por
